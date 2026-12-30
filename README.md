@@ -96,18 +96,13 @@ Do not remove this mod while unconverted places remain. RTM blocks in places ope
 
 ## 開発 / Development
 
-[RTMU本体のリポジトリ](https://github.com/325-Sunnygo/RealTrainModUnofficial)の中に `worldconverter` という名前で置き、サブプロジェクトとしてビルドします。Java 21が必要です。<br>
-Place this repository inside the [RealTrainModUnofficial repository](https://github.com/325-Sunnygo/RealTrainModUnofficial) as `worldconverter` and build it as a subproject. Java 21 is required.
+[RTMU本体のリポジトリ](https://github.com/325-Sunnygo/RealTrainModUnofficial)の直下に、`worldconverter` という名前で置いてビルドします。Java 21が必要です。<br>
+Clone this repository into the [RealTrainModUnofficial repository](https://github.com/325-Sunnygo/RealTrainModUnofficial) as `worldconverter` and build it there. Java 21 is required.
 
 ```sh
 git clone https://github.com/325-Sunnygo/RealTrainModUnofficial.git
 cd RealTrainModUnofficial
 git clone https://github.com/325-Sunnygo/RTMU-Worldconverter_1.21.1.git worldconverter
-echo "include 'worldconverter'" >> settings.gradle
-cat >> fabric/settings.gradle <<'GRADLE'
-include 'worldconverter'
-project(':worldconverter').projectDir = file('../worldconverter/fabric')
-GRADLE
 ./gradlew :worldconverter:assemble                 # NeoForge
 (cd fabric && ./gradlew :worldconverter:assemble)  # Fabric
 ```
