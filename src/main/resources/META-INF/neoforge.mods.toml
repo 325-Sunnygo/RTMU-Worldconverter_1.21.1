@@ -1,0 +1,34 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="GNU LGPLv3 (with an additional term: see LICENSE)"
+
+[[mods]]
+modId="rtmu_worldconverter"
+version="1.21.1-1.0.0"
+displayName="RTMU-Worldconverter_1.21.1"
+authors="325-Sunnygo"
+description='''Opens RTM worlds made with 1.7.10 / 1.12.2 in RealTrainModUnofficial'''
+
+[[mixins]]
+config="rtmu_worldconverter.mixins.json"
+
+[[dependencies.rtmu_worldconverter]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.rtmu_worldconverter]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.rtmu_worldconverter]]
+    modId="realtrainmodunofficial"
+    type="required"
+    versionRange="[1.1.0,)"
+    ordering="AFTER"
+    side="BOTH"

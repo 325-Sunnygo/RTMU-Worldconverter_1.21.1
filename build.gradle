@@ -1,0 +1,29 @@
+//RTMU-Worldconverter_1.21.1 — 1.7.10 / 1.12.2 の RTM ワールドを RTMU で開けるようにする追加 mod。
+//RTMU 本体とは別 jar として配布する (RTMU に依存)。
+plugins {
+    id 'java-library'
+    id 'net.neoforged.gradle.userdev'
+}
+
+version = findProperty('worldconverter_version') ?: '1.0.0'
+group = 'com.portofino.rtmuworldconverter'
+
+base {
+    archivesName = 'RTMU-Worldconverter_1.21.1-neoforge'
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+dependencies {
+    implementation "net.neoforged:neoforge:${neo_version}"
+    //実行時は mods フォルダの RTMU jar が提供する
+    compileOnly rootProject
+}
+
+jar {
+    from('LICENSE')
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

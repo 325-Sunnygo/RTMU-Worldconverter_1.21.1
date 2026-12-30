@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "rtmu_worldconverter",
+  "version": "${version}",
+  "name": "RTMU-Worldconverter",
+  "description": "Opens RTM worlds made with 1.7.10 / 1.12.2 in RealTrainModUnofficial",
+  "authors": ["325-Sunnygo"],
+  "license": "GNU LGPLv3 (with an additional term: see LICENSE)",
+  "environment": "*",
+  "mixins": ["rtmu_worldconverter.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "realtrainmodunofficial": "*"
+  }
+}
