@@ -4,6 +4,7 @@
 [![RTMUnofficial](https://img.shields.io/badge/RTMUnofficial-1.1.0%EF%BD%9E-ffb6ca)](https://github.com/325-Sunnygo/RealTrainModUnofficial)
 [![NeoForge](https://img.shields.io/badge/NeoForge-21.1%EF%BD%9E-e07a2e)](https://neoforged.net/)
 [![Fabric](https://img.shields.io/badge/Fabric-0.16.14%EF%BD%9E-c6a97a)](https://fabricmc.net/)
+[![Release](https://img.shields.io/github/v/release/325-Sunnygo/RTMU-Worldconverter_1.21.1?label=Release&color=2ea44f)](https://github.com/325-Sunnygo/RTMU-Worldconverter_1.21.1/releases/latest)
 
 ## 概要 / About
 
@@ -16,9 +17,6 @@ Just put the world folder into `saves` and open it.<br>
 このmodは Claude Code、Codex を使用して制作しています。<br>
 This mod was made using Claude Code and Codex.
 
-> 現在開発中で、リリースはまだありません。<br>
-> This mod is still in development and has no release yet.
-
 ## 注意事項 / Notice
 
 このmodはワールドを複製せず、**フォルダの中身を直接書き換えます**。一度開いたワールドは、元のバージョンには戻せません。<br>
@@ -28,6 +26,11 @@ This mod was made using Claude Code and Codex.
 This mod does not copy the world. **It rewrites the world folder directly**, and an opened world cannot go back to its old version.<br>
 **Make sure to back up your world data** before opening it.<br>
 The author is not responsible for any damage or loss caused by using this mod.
+
+## ダウンロード / Download
+
+- [最新リリース / Latest Release](https://github.com/325-Sunnygo/RTMU-Worldconverter_1.21.1/releases/latest)
+- [RTMU本体 / RealTrainModUnofficial](https://github.com/325-Sunnygo/RealTrainModUnofficial/releases/latest) (必須 / Required)
 
 ## 対応するワールド / Supported worlds
 
@@ -80,9 +83,7 @@ examplemod:slab@8 = minecraft:stone_slab[type=top]
 
 ## 導入方法 / How to install
 
-リリースはまだないので、下の「開発」の手順でビルドしてください。<br>
 [RTMU本体](https://github.com/325-Sunnygo/RealTrainModUnofficial) **1.1.0以降**を導入した状態で、使うローダーに合う `.jar` を同じ `mods` フォルダに入れます。<br>
-There is no release yet, so build it with the steps under "Development".<br>
 Install [RealTrainModUnofficial](https://github.com/325-Sunnygo/RealTrainModUnofficial) **1.1.0 or later** first, then put the `.jar` for your loader into the same `mods` folder.
 
 - NeoForge : `RTMU-Worldconverter_1.21.1-neoforge-x.x.x.jar`
