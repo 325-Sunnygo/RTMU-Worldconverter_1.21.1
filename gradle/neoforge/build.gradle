@@ -2,10 +2,9 @@
 //RTMU 本体とは別 jar として配布する (RTMU に依存)。
 plugins {
     id 'java-library'
-    id 'net.neoforged.gradle.userdev'
 }
 
-version = '1.0.0'
+version = '1.0.1'
 group = 'com.portofino.rtmuworldconverter'
 
 base {
@@ -14,14 +13,19 @@ base {
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
+sourceSets.main {
+    java.setSrcDirs(['../../neoforge/src/main/java'])
+    resources.setSrcDirs(['../../neoforge/src/main/resources'])
+}
+
 dependencies {
-    implementation "net.neoforged:neoforge:${neo_version}"
+    compileOnly files(rootProject.sourceSets.main.compileClasspath)
     //実行時は mods フォルダの RTMU jar が提供する
     compileOnly rootProject
 }
 
 jar {
-    from('LICENSE')
+    from('../../LICENSE')
 }
 
 tasks.withType(JavaCompile).configureEach {

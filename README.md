@@ -1,7 +1,7 @@
 # RTMU-Worldconverter_1.21.1
 
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-62b47a)](https://www.minecraft.net/)
-[![RTMUnofficial](https://img.shields.io/badge/RTMUnofficial-1.1.0%EF%BD%9E-ffb6ca)](https://github.com/325-Sunnygo/RealTrainModUnofficial)
+[![RTMUnofficial](https://img.shields.io/badge/RTMUnofficial-1.1.1%EF%BD%9E-ffb6ca)](https://github.com/325-Sunnygo/RealTrainModUnofficial)
 [![NeoForge](https://img.shields.io/badge/NeoForge-21.1%EF%BD%9E-e07a2e)](https://neoforged.net/)
 [![Fabric](https://img.shields.io/badge/Fabric-0.16.14%EF%BD%9E-c6a97a)](https://fabricmc.net/)
 [![Release](https://img.shields.io/github/v/release/325-Sunnygo/RTMU-Worldconverter_1.21.1?label=Release&color=2ea44f)](https://github.com/325-Sunnygo/RTMU-Worldconverter_1.21.1/releases/latest)
@@ -83,11 +83,10 @@ examplemod:slab@8 = minecraft:stone_slab[type=top]
 
 ## 導入方法 / How to install
 
-[RTMU本体](https://github.com/325-Sunnygo/RealTrainModUnofficial) **1.1.0以降**を導入した状態で、使うローダーに合う `.jar` を同じ `mods` フォルダに入れます。<br>
-Install [RealTrainModUnofficial](https://github.com/325-Sunnygo/RealTrainModUnofficial) **1.1.0 or later** first, then put the `.jar` for your loader into the same `mods` folder.
+[RTMU本体](https://github.com/325-Sunnygo/RealTrainModUnofficial) **1.1.1以降**を導入した状態で、共通版の `.jar` を同じ `mods` フォルダに入れます。<br>
+Install [RealTrainModUnofficial](https://github.com/325-Sunnygo/RealTrainModUnofficial) **1.1.1 or later** first, then put the universal `.jar` into the same `mods` folder.
 
-- NeoForge : `RTMU-Worldconverter_1.21.1-neoforge-x.x.x.jar`
-- Fabric : `RTMU-Worldconverter_1.21.1-fabric-x.x.x.jar` ※1
+- NeoForge / Fabric 共通版 / Universal : `RTMU-Worldconverter_1.21.1-universal-x.x.x.jar`（Fabric ※1）
 
 まだ変換していない場所が残っている間は、このmodを外さないでください。外して開いた場所のRTMのブロックは失われます。<br>
 Do not remove this mod while unconverted places remain. RTM blocks in places opened without it are lost.
@@ -97,16 +96,8 @@ Do not remove this mod while unconverted places remain. RTM blocks in places ope
 
 ## 開発 / Development
 
-[RTMU本体のリポジトリ](https://github.com/325-Sunnygo/RealTrainModUnofficial)の直下に、`worldconverter` という名前で置いてビルドします。Java 21が必要です。<br>
-Clone this repository into the [RealTrainModUnofficial repository](https://github.com/325-Sunnygo/RealTrainModUnofficial) as `worldconverter` and build it there. Java 21 is required.
-
-```sh
-git clone https://github.com/325-Sunnygo/RealTrainModUnofficial.git
-cd RealTrainModUnofficial
-git clone https://github.com/325-Sunnygo/RTMU-Worldconverter_1.21.1.git worldconverter
-./gradlew :worldconverter:assemble                 # NeoForge
-(cd fabric && ./gradlew :worldconverter:assemble)  # Fabric
-```
+Java 21で、この追加MODをRTMUの `addons/worldconverter/` に配置し、RTMUのルートで `./gradlew worldconverterUniversalJar` を実行します。出力先は `dist/` です。<br>
+With Java 21, place this add-on in RTMU's `addons/worldconverter/` directory and run `./gradlew worldconverterUniversalJar` from the RTMU root. The JAR is written to `dist/`.
 
 ## クレジット / Credits
 
