@@ -5,6 +5,7 @@ import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import com.google.gson.JsonPrimitive;
+import net.minecraft.commands.arguments.blocks.BlockStateParser;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.nbt.ListTag;
@@ -130,6 +131,8 @@ final class LegacyAddons {
         }
         CompoundTag out = tag(IFTTT);
         out.putBoolean("AnyMatch", tile.getBoolean("anyMatch"));
+        out.putBoolean("NotFirst", tile.getBoolean("notFirst"));
+        out.putInt("RedStoneOutput", tile.getInt("redStoneOutput"));
         out.put("ThisList", containers(world, tile, "iftttThis"));
         out.put("ThatList", containers(world, tile, "iftttThat"));
         return new LegacyBlocks.Converted(state, out);
@@ -286,11 +289,11 @@ final class LegacyAddons {
         return out;
     }
 
-    /** 置くブロックは番号で保存されている。今の名前にする */
+    /** 置くブロックは番号とメタデータで保存されている。今の名前と状態にする */
     private static String blockId(LegacyWorld world, int id, int meta) {
         String name = world.blockName(id);
         LegacyBlocks.Converted converted = name == null ? null : LegacyBlocks.convert(world, name, meta, new CompoundTag());
-        return converted == null ? "" : BuiltInRegistries.BLOCK.getKey(converted.state().getBlock()).toString();
+        return converted == null ? "" : BlockStateParser.serialize(converted.state());
     }
 
     private static String text(Object value) {
