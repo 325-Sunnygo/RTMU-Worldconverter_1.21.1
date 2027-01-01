@@ -83,7 +83,8 @@ final class LegacyBlocks {
         }
         String own = LegacyNames.own(name);
         if (own == null) {
-            return LegacyNames.isVanilla(name) ? new Converted(LegacyBlockStates.toState(name, meta), null) : null;
+            return LegacyNames.isVanilla(name) ? new Converted(LegacyBlockStates.toState(name, meta), null)
+                    : LegacyAddons.convert(world, name, meta, tile);
         }
         Machine machine = MACHINES.get(own);
         if (machine != null) {
@@ -485,7 +486,7 @@ final class LegacyBlocks {
     }
 
     /** その状態を持つブロックなら値を入れる。範囲の外の値は無視する */
-    private static BlockState with(BlockState state, String name, int value) {
+    static BlockState with(BlockState state, String name, int value) {
         Property<?> property = state.getBlock().getStateDefinition().getProperty(name);
         if (property == null) {
             return state;

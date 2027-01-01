@@ -50,6 +50,7 @@ Each chunk is converted when it is loaded. Places you have not visited yet are c
 - 架線柱、碍子、架線、信号機、コネクタ、信号変換器 / Poles, insulators, wires, signals, connectors and signal converters
 - 踏切、照明、転轍機、改札、券売機、看板、足場など / Crossing gates, lights, points, ticket gates, vendors, signboards, scaffolds and more
 - 列車、台車、編成、車止め、列車検知器 / Trains, bogies, formations, bumping posts and train detectors
+- SignalControllerMod・ATSAssistModのブロック (設定ごと。RTMU版の各modが必要) / Blocks of SignalControllerMod and ATSAssistMod with their settings (needs the RTMU versions of those mods)
 - チェストやプレイヤーが持つRTMのアイテム / RTM items in chests and player inventories
 - バニラのブロックとエンティティ (Minecraft自身の変換を使用) / Vanilla blocks and entities (using Minecraft's own upgrade)
 
